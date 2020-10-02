@@ -1,0 +1,1 @@
+Our application currently requires the following variables
