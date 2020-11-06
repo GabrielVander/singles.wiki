@@ -1,8 +1,3 @@
-~To deploy our application we chose to use [Netlify](https://app.netlify.com/). That being said we currently have **two** continuous deployments:~
-
-* ~[Production server](https://singles-app.netlify.app/) which deploys from _master_~ **_Deprecated_**
-* ~[Development server](https://singles-app-dev.netlify.app/) which deploys from _develop_~ **_Deprecated_**
-
 We decided to switch from Netlify to [Firebase Hosting](https://firebase.google.com/docs/hosting) due to some issues with [React Router](https://reactrouter.com/web/guides/quick-start). Currently, we have **one** deployment that will mainly host our live site (production build) but can also be used for testing certain features if it needs be
 
 ***
